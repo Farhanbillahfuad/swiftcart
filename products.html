@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftCart – Products</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-logo">🛍️</span>
+          <span class="brand-text">SwiftCart</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="products.html" class="nav-link active">Products</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="index.html#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-button cart-button" id="cart-btn">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+          <button class="icon-button nav-toggle" id="nav-toggle">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Products Section (full catalog) -->
+      <section id="products" class="products">
+        <div class="container">
+          <div class="products-header">
+            <div>
+              <h2 class="section-title">Our Products</h2>
+              <p class="section-subtitle">
+                Browse categories or explore all products from the Fake Store
+                API.
+              </p>
+            </div>
+            <div class="products-meta">
+              <span id="product-count-label">Loading products...</span>
+            </div>
+          </div>
+
+          <!-- Category Filters -->
+          <div class="category-bar" id="category-bar">
+            <!-- Buttons injected by JavaScript -->
+          </div>
+
+          <!-- Loading State -->
+          <div class="loader-wrapper" id="loader">
+            <div class="loader"></div>
+            <p>Fetching awesome products for you...</p>
+          </div>
+
+          <!-- Products Grid -->
+          <div class="product-grid" id="product-grid">
+            <!-- Product cards injected by JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="about">
+        <div class="container about-inner">
+          <div class="about-content">
+            <h2 class="section-title">About SwiftCart</h2>
+            <p>
+              SwiftCart is a modern demo e‑commerce experience built on top of
+              the Fake Store API. It focuses on clean design, smooth
+              interactions and delightful UX – perfect for learning API
+              integration and frontend architecture.
+            </p>
+            <p>
+              This project showcases dynamic category filters, modals, loading
+              states, and a simple cart system without using any heavy
+              JavaScript framework.
+            </p>
+          </div>
+          <div class="about-highlight">
+            <h3>Built With</h3>
+            <ul>
+              <li>Semantic HTML5</li>
+              <li>Modern CSS (Flexbox & Grid)</li>
+              <li>Vanilla JavaScript (Fetch API)</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Details Modal -->
+      <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <button class="modal-close" id="modal-close" aria-label="Close details">
+            ×
+          </button>
+          <div class="modal-body">
+            <div class="modal-image-wrapper">
+              <img id="modal-image" alt="Product image" />
+            </div>
+            <div class="modal-content">
+              <p class="modal-category" id="modal-category"></p>
+              <h2 id="modal-title"></h2>
+              <p class="modal-description" id="modal-description"></p>
+              <div class="modal-meta">
+                <span class="modal-price" id="modal-price"></span>
+                <span class="modal-rating" id="modal-rating"></span>
+              </div>
+              <div class="modal-actions">
+                <button class="btn btn-primary" id="modal-add-to-cart">
+                  Add to Cart
+                </button>
+                <button class="btn btn-outline" id="modal-buy-now">
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Drawer -->
+      <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button class="icon-button" id="cart-close">×</button>
+        </div>
+        <div class="cart-body" id="cart-items">
+          <!-- Cart items injected by JavaScript -->
+        </div>
+        <div class="cart-footer">
+          <div class="cart-summary">
+            <span>Total</span>
+            <strong id="cart-total">$0.00</strong>
+          </div>
+          <button class="btn btn-primary cart-checkout">Checkout</button>
+        </div>
+      </aside>
+      <div class="cart-overlay" id="cart-overlay"></div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <h3>SwiftCart</h3>
+          <p>
+            Your one‑stop shop for all your fashion and lifestyle needs.
+            Quality products, fast delivery, and excellent support.
+          </p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Quick Links</h4>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="#about">About</a>
+            <a href="index.html#contact">Contact</a>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <a href="#">FAQ</a>
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">Privacy Policy</a>
+          </div>
+          <div>
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a href="#">Facebook</a>
+              <a href="#">Instagram</a>
+              <a href="#">Twitter</a>
+              <a href="#">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 SwiftCart, Inc. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SwiftCart - Your Smart Shopping Hub</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <a href="index.html" class="brand">
+          <span class="brand-logo">🛍️</span>
+          <span class="brand-text">SwiftCart</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="index.html" class="nav-link active">Home</a>
+          <a href="products.html" class="nav-link">Products</a>
+          <a href="products.html#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-button cart-button" id="cart-btn">
+            <span class="cart-icon">🛒</span>
+            <span class="cart-count" id="cart-count">0</span>
+          </button>
+          <button class="icon-button nav-toggle" id="nav-toggle">
+            ☰
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="hero-badge">New Season • New Style</p>
+            <h1 class="hero-title">Best Collection For You</h1>
+            <p class="hero-subtitle">
+              Discover trending fashion, electronics, jewelry and more — all in
+              one smart shopping experience.
+            </p>
+            <div class="hero-actions">
+              <a href="products.html" class="btn btn-primary">Shop Now</a>
+              <button class="btn btn-outline" id="view-trending-btn">
+                View Trending
+              </button>
+            </div>
+            <div class="hero-metrics">
+              <div>
+                <h3>10k+</h3>
+                <p>Happy Customers</p>
+              </div>
+              <div>
+                <h3>1–3 Days</h3>
+                <p>Fast Delivery</p>
+              </div>
+              <div>
+                <h3>4.8★</h3>
+                <p>Average Rating</p>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-card hero-card-main">
+              <div class="hero-tag">Trending</div>
+              <img
+                src="https://images.pexels.com/photos/5632371/pexels-photo-5632371.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Shopping bags"
+              />
+              <div class="hero-card-body">
+                <h3>Curated Picks Just For You</h3>
+                <p>Handpicked products from trusted brands.</p>
+              </div>
+            </div>
+            <div class="hero-card hero-card-small">
+              <img
+                src="https://images.pexels.com/photos/5632402/pexels-photo-5632402.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Online shopping"
+              />
+              <div class="hero-card-body">
+                <h3>Secure Checkout</h3>
+                <p>SSL encrypted & trusted payments.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="features">
+        <div class="container">
+          <h2 class="section-title">Why Choose SwiftCart?</h2>
+          <p class="section-subtitle">
+            A modern shopping experience built around speed, trust and comfort.
+          </p>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <div class="feature-icon">⚡</div>
+              <h3>Fast Delivery</h3>
+              <p>Get your products delivered to your doorstep within days.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">🔒</div>
+              <h3>Secure Payment</h3>
+              <p>Encrypted payments with industry‑standard security layers.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">💬</div>
+              <h3>24/7 Support</h3>
+              <p>We are always here to help, any day, any time.</p>
+            </article>
+
+            <article class="feature-card">
+              <div class="feature-icon">🎯</div>
+              <h3>Curated Products</h3>
+              <p>Only the best‑rated and most loved items for you.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trending Now Section (Home highlight) -->
+      <section class="products home-trending">
+        <div class="container">
+          <section class="trending">
+            <div class="trending-header">
+              <h3>Trending Now</h3>
+              <p>Hand‑picked best sellers curated just for you.</p>
+            </div>
+            <div class="trending-grid" id="trending-grid">
+              <!-- Top 3 products injected by JavaScript -->
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <!-- Note: Full product catalog and About section live on products.html -->
+
+      <!-- Contact / Newsletter + Footer -->
+      <section id="contact" class="newsletter">
+        <div class="container newsletter-inner">
+          <div class="newsletter-content">
+            <h2>Subscribe to our newsletter</h2>
+            <p>
+              Get the latest news, articles and resources delivered straight to
+              your inbox every week.
+            </p>
+          </div>
+          <form class="newsletter-form" onsubmit="event.preventDefault();">
+            <input
+              type="email"
+              placeholder="Enter your email"
+              aria-label="Email address"
+              required
+            />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="container footer-inner">
+          <div class="footer-brand">
+            <h3>SwiftCart</h3>
+            <p>
+              Your one‑stop shop for all your fashion and lifestyle needs.
+              Quality products, fast delivery, and excellent support.
+            </p>
+          </div>
+          <div class="footer-links">
+            <div>
+              <h4>Quick Links</h4>
+              <a href="index.html">Home</a>
+              <a href="products.html">Products</a>
+              <a href="products.html#about">About</a>
+              <a href="#contact">Contact</a>
+            </div>
+            <div>
+              <h4>Support</h4>
+              <a href="#">FAQ</a>
+              <a href="#">Shipping</a>
+              <a href="#">Returns</a>
+              <a href="#">Privacy Policy</a>
+            </div>
+            <div>
+              <h4>Follow Us</h4>
+              <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">LinkedIn</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 SwiftCart, Inc. All rights reserved.</p>
+        </div>
+      </footer>
+
+      <!-- Product Details Modal -->
+      <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+          <button class="modal-close" id="modal-close" aria-label="Close details">
+            ×
+          </button>
+          <div class="modal-body">
+            <div class="modal-image-wrapper">
+              <img id="modal-image" alt="Product image" />
+            </div>
+            <div class="modal-content">
+              <p class="modal-category" id="modal-category"></p>
+              <h2 id="modal-title"></h2>
+              <p class="modal-description" id="modal-description"></p>
+              <div class="modal-meta">
+                <span class="modal-price" id="modal-price"></span>
+                <span class="modal-rating" id="modal-rating"></span>
+              </div>
+              <div class="modal-actions">
+                <button class="btn btn-primary" id="modal-add-to-cart">
+                  Add to Cart
+                </button>
+                <button class="btn btn-outline" id="modal-buy-now">
+                  Buy Now
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Drawer -->
+      <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button class="icon-button" id="cart-close">×</button>
+        </div>
+        <div class="cart-body" id="cart-items">
+          <!-- Cart items injected by JavaScript -->
+        </div>
+        <div class="cart-footer">
+          <div class="cart-summary">
+            <span>Total</span>
+            <strong id="cart-total">$0.00</strong>
+          </div>
+          <button class="btn btn-primary cart-checkout">Checkout</button>
+        </div>
+      </aside>
+      <div class="cart-overlay" id="cart-overlay"></div>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+  </html>
+
